@@ -184,11 +184,12 @@ npm run dev
 
 Contributions are welcome! Please open an issue or submit a pull request for any bug fixes, features, or improvements.
 
-## Author
----
+## 📌 Author
+
 Kavya Agarwal || Aspiring Software Engineer
 ---
 GL Bajaj Institute of Technology and Management (B. Tech CSE-AIML)
+Built with ❤️ using React, Node.js, MongoDB, and Google Gemini AI.
+
 ---
 
-Built with ❤️ using React, Node.js, MongoDB, and Google Gemini AI.
