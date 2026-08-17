@@ -186,10 +186,11 @@ Contributions are welcome! Please open an issue or submit a pull request for any
 
 ## 📌 Author
 
-Kavya Agarwal || Aspiring Software Engineer
+Kavya Agarwal || Aspiring Software Engineer 
+---
+Key Skills : ML || DA || GenAI || Backend
 ---
 GL Bajaj Institute of Technology and Management (B. Tech CSE-AIML)
-Built with ❤️ using React, Node.js, MongoDB, and Google Gemini AI.
-
 ---
+Built with ❤️ using React, Node.js, MongoDB, and Google Gemini AI.
 
