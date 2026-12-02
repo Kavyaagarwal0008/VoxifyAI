@@ -1,10 +1,29 @@
-import express from "express"
-import { askAssistant, getAssistantConfig } from "../Controllers/assistant.controller.js"
+import express from "express";
 
-const assistantRouter = express.Router()
+import {
+    askAssistant,
+    getAssistantConfig
+} from "../Controllers/assistant.controller.js";
 
-assistantRouter.get("/config/:userId", getAssistantConfig)
-assistantRouter.post("/ask", askAssistant)
+import { isAuth } from "../Middlewares/isAuth.js";
+import { checkPlanExpiry } from "../Middlewares/checkPlanExpiry.js";
 
 
-export default assistantRouter
+const assistantRouter = express.Router();
+
+
+assistantRouter.get(
+    "/config/:userId",
+    getAssistantConfig
+);
+
+
+assistantRouter.post(
+    "/ask",
+    isAuth,
+    checkPlanExpiry,
+    askAssistant
+);
+
+
+export default assistantRouter;

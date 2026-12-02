@@ -1,11 +1,30 @@
-import express from "express"
-import { isAuth } from "../Middlewares/isAuth.js"
-import { getCurrentUser, saveAssistant } from "../Controllers/user.controller.js"
+import express from "express";
 
-const userRouter = express.Router()
+import { isAuth } from "../Middlewares/isAuth.js";
+import { checkPlanExpiry } from "../Middlewares/checkPlanExpiry.js";
 
-userRouter.get("/current-user", isAuth, getCurrentUser)
-userRouter.post("/save-assistant", isAuth, saveAssistant)
+import {
+    getCurrentUser,
+    saveAssistant
+} from "../Controllers/user.controller.js";
 
 
-export default userRouter
+const userRouter = express.Router();
+
+
+userRouter.get(
+    "/current-user",
+    isAuth,
+    checkPlanExpiry,
+    getCurrentUser
+);
+
+
+userRouter.post(
+    "/save-assistant",
+    isAuth,
+    saveAssistant
+);
+
+
+export default userRouter;
